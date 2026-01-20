@@ -1,0 +1,23 @@
+{
+  "name": "playwrightagents_realworld",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "set DEBUG=true && playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:smoke": "playwright test tests/smokeTests.spec.js",
+    "test:login": "playwright test tests/loginTests.spec.js",
+    "test:smoke:debug": "set DEBUG=true && playwright test tests/smokeTests.spec.js --debug",
+    "test:login:debug": "set DEBUG=true && playwright test tests/loginTests.spec.js --debug"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}
