@@ -8,6 +8,10 @@ module.exports = {
     validUser: {
       username: 'Solon_Robel60',
       password: 's3cret'
+    },
+    invalidUser: {
+      username: 'invalid_user',
+      password: 'wrong_pass'
     }
   },
 

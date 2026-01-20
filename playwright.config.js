@@ -1,7 +1,6 @@
 const { defineConfig, devices } = require('@playwright/test');
 
 module.exports = defineConfig({
-  runner: 'agent',
   testDir: './',
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
