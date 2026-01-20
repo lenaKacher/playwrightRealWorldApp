@@ -1,0 +1,29 @@
+# Node.js
+node_modules/
+package-lock.json
+
+# Playwright test outputs
+playwright-report/
+test-results/
+*.log
+
+# VSCode settings
+.vscode/
+
+# OS/Editor junk
+.DS_Store
+Thumbs.db
+
+# Playwright trace/videos/screenshots (если используешь)
+trace.zip
+*.zip
+screenshots/
+*.png
+*.mp4
+
+# Env/config (если чувствительная инфа)
+.env
+config/testConfig.js
+
+# Optional: seed/test artifacts
+seed.spec.ts
